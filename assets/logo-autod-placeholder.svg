@@ -1,0 +1,6 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#0F172A"/>
+  <path d="M120 332L205 180L258 272L306 196L392 332H340L306 274L258 350L205 258L172 332H120Z" fill="#38BDF8"/>
+  <circle cx="392" cy="142" r="34" fill="#22C55E"/>
+  <text x="256" y="426" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF">AUTOD</text>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "Autod Finance AI - EXEMPLO PLACEHOLDER",
+  "description": "Este arquivo e apenas um modelo. Nao e o workflow real exportado do n8n.",
+  "warning": "Exporte o workflow real no n8n e salve como workflow/autod-finance-ai.json depois de revisar segredos.",
+  "nodes_expected": [
+    "Manual Trigger",
+    "Edit Fields - Tickers",
+    "Split Out",
+    "Loop Over Items",
+    "HTTP Request - BRAPI",
+    "Edit Fields - Preparar Cotacao",
+    "Aggregate",
+    "HTTP Request - NewsAPI",
+    "Code - Preparar Noticias",
+    "Merge - Dados e Noticias",
+    "Code - Montar Contexto IA",
+    "Basic LLM Chain - Gemini",
+    "Code - Preparar Resposta IA",
+    "Merge - Dados e IA",
+    "Code - Montar Email",
+    "Gmail - Send Message"
+  ],
+  "credentials": {
+    "brapi": "Configure no n8n. Nao coloque a chave neste arquivo.",
+    "newsapi": "Configure no n8n. Nao coloque a chave neste arquivo.",
+    "gemini": "Configure no n8n. Nao coloque a chave neste arquivo.",
+    "gmail": "Configure OAuth2 no n8n."
+  }
+}

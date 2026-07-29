@@ -1,0 +1,20 @@
+{
+  "resumo": "O conjunto de ativos monitorados apresentou desempenho misto. As noticias indicam um ambiente de cautela, com fatores setoriais distintos para energia, bancos, industria e mineracao.",
+  "sentimento": 58,
+  "cenario": "Misto",
+  "insights": [
+    "PETR4 apresentou desempenho positivo em meio a noticias do setor de energia, mas nao e possivel afirmar causalidade direta.",
+    "WEGE3 registrou maior pressao relativa entre os ativos monitorados.",
+    "VALE3 deve ser analisada tambem em conjunto com noticias sobre minerio de ferro e China."
+  ],
+  "analise_ativos": [
+    {
+      "ticker": "PETR4",
+      "analise": "O ativo apresentou valorizacao no periodo analisado. As noticias relacionadas ao setor podem estar associadas ao movimento, mas a evidencia disponivel nao permite concluir causalidade."
+    },
+    {
+      "ticker": "VALE3",
+      "analise": "A analise da Vale depende de noticias sobre mineracao, minerio de ferro e demanda chinesa. Caso nao existam noticias recentes, a confianca deve ser considerada baixa."
+    }
+  ]
+}
