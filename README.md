@@ -2,7 +2,7 @@
 
 Sistema automatizado de monitoramento financeiro com n8n, BRAPI, NewsAPI, Google Gemini e Gmail.
 
-O projeto coleta cotacoes de ativos brasileiros, busca noticias relacionadas, usa IA generativa para gerar uma analise contextual e entrega um relatorio executivo em HTML por e-mail.
+O projeto coleta cotacoes de ativos brasileiros, busca notícias relacionadas, usa IA generativa para gerar uma análise contextual e entrega um relatorio executivo em HTML por e-mail.
 
 > Este repositorio e um pacote de portifolio. O workflow real do n8n deve ser exportado pelo usuario e colocado em `workflow/autod-finance-ai.json`.
 
