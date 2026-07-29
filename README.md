@@ -1,4 +1,4 @@
-# Autod Finance AI
+﻿# Autod Finance AI
 
 Sistema automatizado de monitoramento financeiro com n8n, BRAPI, NewsAPI, Google Gemini e Gmail.
 
@@ -7,6 +7,12 @@ O projeto coleta cotacoes de ativos brasileiros, busca notícias relacionadas, u
 > Este repositorio e um pacote de portifolio. O workflow real do n8n deve ser exportado pelo usuario e colocado em `workflow/autod-finance-ai.json`.
 
 ## Visao Geral
+
+### Workflow no n8n
+
+![Fluxo n8n do Autod Finance AI](docs/fluxo-n8n.png)
+
+### Arquitetura do Pipeline
 
 ```mermaid
 flowchart TD
@@ -107,3 +113,4 @@ Consulte [docs/roadmap.md](docs/roadmap.md).
 ## Licenca
 
 Distribuido sob a licenca MIT. Veja [LICENSE](LICENSE).
+
